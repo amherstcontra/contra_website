@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Civility for Whom?"
-date:   2026-12-03 08:00:00 -0400
+date:   2026-11-03 08:00:00 -0400
 issue: 3
 semester: Fall 2026
 author: Sarria Joe
